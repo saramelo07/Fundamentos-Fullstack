@@ -1,0 +1,34 @@
+body {
+  background-image: url("https://www.viagenspossiveis.com.br/wp-content/uploads/2013/02/C360_2012-11-19-17-59-02.jpg?_gl=1*18g7t8b*_ga*OTkzNzA1MTIwLjE3MTgwNDk5NTc.*_ga_37GXT4VGQK*MTcyNTM4NTc0Mi4xNy4xLjE3MjUzODY2OTUuMC4wLjA.");
+  background-size: cover;
+}
+
+header {
+  background-color: #248030;
+  color: #ffff;
+  border-radius: 5px;
+}
+
+main {
+  background-color: #ffff8c;
+  color: #000000;
+  border-radius: 5px;
+}
+
+/* Não aplicou o section, apenas o a, e não colocou o font-weight */
+section a {
+  color: #248030;
+  font-weight:bold ;
+}
+
+/* Button segue a mesma linha, não precisava do form.
+? Deveria ter posto border 2px solid e a cor ou transparent */
+form button{
+  background-color: #248030;
+  border-radius: 5px;
+}
+
+footer {
+  background-color: #ffff;
+  border-radius: 5px;
+}

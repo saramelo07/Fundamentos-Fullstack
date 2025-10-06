@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  font-family: "Noto Serif", serif;
+  font-weight: 500;
+}
+
+h2 {
+  font-family: "Noto Serif", serif;
+  font-weight: 400;
+}
+
+.description {
+  font-family: "Inter", sans-serif;
+}
+
+button {
+  border: none;
+  border-radius: 20px;
+  font-size: 15px;
+  margin: 10px;
+  padding: 09px;
+}
+
+.btn-black {
+  background-color: #000;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-weight: bolder;
+  display: inline-block;
+  margin: 20px 10px 20px 10px;
+  padding: 10px 20px 10px 20px;
+}
+
+.btn {
+  background-color: #47abf6;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  display: inline-block;
+  margin: 20px 10px 20px 10px;
+  padding: 10px 20px 10px 20px;
+}
+
+footer {
+  display: block;
+  padding: 20px;
+  background-color: #000;
+  color: #fff;
+}
+
+header, section {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}

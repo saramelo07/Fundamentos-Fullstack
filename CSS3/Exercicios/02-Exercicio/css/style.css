@@ -1,0 +1,34 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+/* ! Correção: 
+ - Não aplicou nada em body, nem em header e sim em h1 colocando um margin em cima e embaixo.
+ - Não usoou tanto margin e padding pra ajustar o tamanho, seria apenas height e width. */
+
+body {
+  padding: 25px;
+}
+
+header {
+  display: inline-block;
+  margin: 15px;
+}
+
+li {
+  display: inline-block;
+  margin: 10px;
+  padding: 35px 100px 140px 35px;
+  background-color: #1c1a1d;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.selected {
+  border: 4px #0088d8 solid;
+}
+
+.hidden {
+  display: none;
+}
