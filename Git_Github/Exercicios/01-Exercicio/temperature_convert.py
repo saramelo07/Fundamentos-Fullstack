@@ -9,7 +9,7 @@ def fahrenheit_to_celsius(fahrenheit):
 def main():
      while True:
     print("Bem-vindo ao conversor de temperaturas!")
-    hoice = input("Digite 'C' para converter Celsius para Fahrenheit ou 'F' para converter Fahrenheit para Celsius: ").upper()
+    choice = input("Digite 'C' para converter Celsius para Fahrenheit ou 'F' para converter Fahrenheit para Celsius: ").upper()
 
     if choice == 'C':
     temp_c = float(input("Digite a temperatura em Celsius: "))
